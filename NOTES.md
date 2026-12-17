@@ -2,7 +2,7 @@
 
 ## Server
 
-I connected the official filesystem MCP server (`@modelcontextprotocol/server-filesystem`) at project scope, limited to `./docs`. `docs/api.md` is the API reference, and it must stay in sync with `routes/`. The server lets Claude read it as a tool. The server needs no credentials, so `.mcp.json` holds no secret. The permission rule allows only `mcp__docs__read_text_file`. The server also has write tools (`write_file`, `edit_file`, `move_file`), and those still ask for approval. Note: the entry uses `cmd /c npx`, so it starts on Windows only. On macOS or Linux, change `command` to `npx` and remove `/c` from `args`.
+I connected the official filesystem MCP server (`@modelcontextprotocol/server-filesystem`) at project scope, limited to `./docs`. `docs/api.md` is the API reference, and it must stay in sync with `routes/`. The server lets Claude read it as a tool. The server needs no credentials, so `.mcp.json` holds no secret. The permission rule allows only `mcp__docs__read_text_file`. The server also has write tools (`write_file`, `edit_file`, `move_file`), and those still ask for approval. The entry starts the server with plain `npx`, not `cmd /c npx`, so the same config works on Windows, macOS and Linux.
 
 ## Skill
 
